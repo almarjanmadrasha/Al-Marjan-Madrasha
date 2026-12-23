@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://almarjanmadrasha.blogspot.com/sitemap.xml
